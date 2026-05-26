@@ -1,0 +1,8 @@
+{
+  "name": "Smart Job Portal",
+  "description": "A minimal, high-contrast black and white smart job marketplace featuring automated matchmaking, resume-matching assessments, Cover Letter custom creators, and mock AI interview coaches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
